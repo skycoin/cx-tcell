@@ -1,4 +1,4 @@
-module github.com/0magnet/cx-tcell
+module github.com/skycoin/cx-tcell
 
 go 1.27.5
 
