@@ -161,3 +161,8 @@ go test ./...
 
 The tests draw on a simulated screen and on a mock terminal, so they need no
 terminal. `testdata/screen.cx` runs through cx with the library registered.
+
+## Licence
+
+[BSD-1-Clause](LICENSE). The library uses [tcell](https://github.com/gdamore/tcell), which is under the
+Apache License 2.0.
