@@ -11,7 +11,7 @@ import (
 	"time"
 
 	"github.com/skycoin/skycoin-cx/t0-cx-core-valuetypes"
-	cx "github.com/skycoin/skycoin-cx/t11-cx-command-cx"
+	cx "github.com/skycoin/skycoin-cx/t8-cx-command-cx"
 )
 
 const screenTestDeadline = 20 * time.Second
